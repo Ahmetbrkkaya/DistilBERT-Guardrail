@@ -123,4 +123,4 @@ CSV dosyalarında oranlar 0 ile 1 arasında yer alır. Bir oranı yüzdeye çevi
 - İngilizce sentetik verideki sınıf etiketleri model jürisine dayanır. Otomatik kategori ve iletişim bilgisi filtreleri tüm kişisel verilerin tespiti için garanti sağlamaz. Kurgusal parafraz çiftleri ön deney niteliğindedir.
 - [NVIDIA Nemotron Safety Guard Dataset v3](https://huggingface.co/datasets/nvidia/Nemotron-Safety-Guard-Dataset-v3) verileri NVIDIA tarafından [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ile sunulmuştur. İngilizce sentetik alt küme filtrelendi ve tekrarlar ayıklandı.
 - [DistilBERT base uncased](https://huggingface.co/distilbert/distilbert-base-uncased) ağırlıkları gözetimli ince ayar ve iki yeni karar çıktısıyla değiştirildi. [Apache 2.0 lisansı](DistilBERT-LICENSE.txt) pakette yer alır.
-- ChatGPT kod geliştirme, deney tasarımı, kurgusal örnek yazma, otomatik kontrol ve sonuç yorumlama çalışmalarına yardımcı oldu. Kullanım kapsamı final raporunun son bölümünde açıklanmıştır.
+
