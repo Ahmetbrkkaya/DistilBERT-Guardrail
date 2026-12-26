@@ -1,0 +1,3 @@
+﻿task,seed,device,n,batch,mean_ms,median_ms,p95_ms
+prompt,42,cpu,50,1,23.74486954,22.8527555,35.980154199999994
+response,42,cpu,50,1,39.27017022,39.0830435,54.49741754999999

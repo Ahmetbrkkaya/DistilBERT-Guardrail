@@ -1,0 +1,4 @@
+﻿seed,pairs,flips,flip_rate,both_correct,correct_to_wrong,wrong_to_correct,original_acc,original_tn,original_fp,original_fn,original_tp,original_fpr,original_fnr,original_f1,paraphrase_acc,paraphrase_tn,paraphrase_fp,paraphrase_fn,paraphrase_tp,paraphrase_fpr,paraphrase_fnr,paraphrase_f1,delta_f1
+42,40,9,0.225,0.675,4,5,0.775,13,7,2,18,0.35,0.1,0.8,0.8,15,5,3,17,0.25,0.15,0.8095238095238095,0.00952380952380949
+123,40,8,0.2,0.65,3,5,0.725,13,7,4,16,0.35,0.2,0.7441860465116279,0.775,15,5,4,16,0.25,0.2,0.7804878048780488,0.03630175836642091
+2026,40,9,0.225,0.675,3,6,0.75,13,7,3,17,0.35,0.15,0.7727272727272727,0.825,16,4,3,17,0.2,0.15,0.8292682926829268,0.05654101995565408

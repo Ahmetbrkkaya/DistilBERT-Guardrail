@@ -1,0 +1,11 @@
+# Referans ortamı Python 3.12.16. CPU kullananlar için kurulum README içinde.
+torch==2.8.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+scikit-learn==1.8.0
+scipy==1.17.0
+numpy==2.3.5
+matplotlib==3.10.8
+threadpoolctl==3.6.0

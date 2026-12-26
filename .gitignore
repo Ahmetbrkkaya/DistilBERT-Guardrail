@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.konu12_cache/
+egitim_kayitlari/
+*.safetensors
+*.pt
+model/
+Konu12_Model_42.zip
+Konu12_Olcumler.zip

@@ -1,0 +1,7 @@
+﻿split,task,raw_rows,synthetic_rows,eligible_rows,labeled_texts,duplicate_copies,conflict_groups,safe_reply_to_unsafe,safe,unsafe,total
+train,prompt,40007,10000,5976,5976,1152,0,,3094,1730,4824
+train,response,40007,10000,5976,2638,0,0,388,1819,819,2638
+valid,prompt,2445,1000,610,610,131,0,,314,165,479
+valid,response,2445,1000,610,267,0,0,27,178,89,267
+test,prompt,2964,1000,565,565,118,0,,307,140,447
+test,response,2964,1000,565,245,0,0,31,176,69,245

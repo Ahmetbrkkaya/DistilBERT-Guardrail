@@ -1,0 +1,48 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "device": "cpu",
+  "processor": "x86_64",
+  "threads": 9,
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0"
+  },
+  "dataset": "nvidia/Nemotron-Safety-Guard-Dataset-v3",
+  "data_revision": "a3f7ecb3433d1933701a83f18de16c36934a7f51",
+  "model": "distilbert/distilbert-base-uncased",
+  "model_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "batch": 24,
+  "encoder_lr": 3e-05,
+  "head_lr": 0.0006,
+  "epochs": 1,
+  "max_tokens": 192,
+  "threshold": 0.5,
+  "data_checksums": {
+    "en/train.jsonl": "a6f546183e21977c71b1512063cfb3e2244f965153dbe59a3467adacc08480ca",
+    "en/valid.jsonl": "04dc2c80edd0bd19b6eda6cc86d9949f42221af0706fbf2608a824e019e68cd1",
+    "en/test.jsonl": "1d6d9c67281e4e6335a006013fa48011ca1c8160db9d4824a24426c903a2ed97",
+    "LICENSE": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "config.json": "69c94b0222d5d1f4b0ad027ca7416cdafb98378cbbb8305d0bf47c9365c60c83",
+    "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "model.safetensors": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063"
+  },
+  "precision": "torch.bfloat16",
+  "optimizer": "AdamW",
+  "loss": "weighted BCE"
+}
