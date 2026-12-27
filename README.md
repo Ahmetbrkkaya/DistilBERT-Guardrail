@@ -34,7 +34,7 @@ Hazır modeli kullanmak için doğrudan 2. bölüme geçebilirsiniz.
 2. Yeni bir oturum aç. Varsa GPU seçmek eğitimi hızlandırır. Ücretli bir API gerekmez.
 3. **Çalışma zamanı → Tümünü çalıştır** seçeneğini kullan. Temel model ve veri yaklaşık 314 MB tutar. Üç ağırlık dosyası ve çıktı arşivleri için en az 2 GB boş alan ayır.
 4. Defter, aynı çalışma dizininde tamamlanmış eğitimleri devam ettirebilir. Her şeyi baştan çalıştırmak için YENIDEN_EGIT değerini True yap. Colab geçici dizini silinirse kaydedilmemiş eğitimler de silinir.
-5. Çalışma tamamlandığında dosya panelinden Konu12_Olcumler.zip ve Konu12_Model_42.zip arşivlerini indir. Birincisi grafik ve ölçümleri, ikincisi gösterim ağırlıklarını içerir.
+5. Çalışma tamamlandığında dosya panelinden Konu12_Olcumler.zip ve Model.zip arşivlerini indir. Birincisi grafik ve ölçümleri, ikincisi gösterim ağırlıklarını içerir.
 
 Defterdeki kaydedilmiş sonuçlar yerel CPU çalışmasına aittir. Colab kurulu PyTorch sürümünü korur. Sabit tohum kullanılsa bile farklı işlemci, GPU ve paketler küçük sayısal farklara yol açabilir. Bu nedenle kullanılan sürümleri sonuclar/ortam.json içine kaydediyoruz.
 
