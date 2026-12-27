@@ -1,6 +1,6 @@
 # DistilBERT ile giriş ve çıkış güvenlik taraması
 
-**Ahmet Burak Kaya  · LLM Siber Güvenlik · 24 Aralık 2026**
+**Ahmet Burak Kaya  · LLM Siber Güvenlik **
 
 Bu çalışmada kullanıcı istekleriyle model yanıtları ayrı etiketlenir. Bir istek riskli olsa da o isteğe verilen ret yanıtı güvenli olabilir. Filtrelenen eğitim kayıtlarında 388 riskli istek güvenli bir yanıtla eşleşti. Bu yanıtların kaçının ret olduğu ayrıca ölçülmedi. İki farklı karar için tek bir DistilBERT dil modeli ve iki ayrı sınıflandırma çıkışı kullanıldı.
 
